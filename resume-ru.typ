@@ -66,23 +66,9 @@
     inset: (left: 0.4em),
     gr[Линкедин:], [#link("https://www.linkedin.com/in/belarustianin")[in/belarustianin]],
     gr[Телеграм:], [#link("https://t.me/belarustianin")[\@belarustianin]],
-    gr[Почта:], [#link("mailto:pavelmakovich+cv-ru\@gmail.com")[pavelmakovich\@gmail.com]],
-    // gr[Телефон:], [+375 29 3 567 443],
+    gr[Почта:], [#link("mailto:pavelmakovich+cv-ru@gmail.com")[pavelmakovich\@gmail.com]],
   )
 ]
-
-// #columns(2)[
-//   #stack(dir: ttb)[
-//     / Email: #link("mailto:pavelmakovich\@gmail.com")[pavelmakovich\@gmail.com] \
-//     / Blog: https://mkvch.pgs.sh/ \
-//     / Projects: https://github.com/makovich \
-//     #colbreak()
-//     / LinkedIn: https://www.linkedin.com/in/belarustianin \
-//     / Telegram: \@belarustianin \
-//     / Mobile: +375 29 3 567 443 \
-//   ]
-// ]
-//
 
 #let p(it) = pad(left: 0.4em, par(
   first-line-indent: (amount: 1em, all: true),
@@ -215,6 +201,16 @@
 ]
 
 #job(
+  "Частное лицо", "ноябрь 2025 ... сентябрь 2026",
+  [Коротко], [
+    PLM системы (конвертация, импортирование и экспортирование документов) \
+    Kubernetes (планирование и осуществление миграции ресурсов кластера с RKE1 на RKE2) \
+    Создание инсталляционного дистрибутива программного комплекса \
+  ],
+  [Технологии], [K8s, T-Flex DOCs, IPS PLM, ASP.NET Core, Groovy (JVM).],
+)
+
+#job(
   "Athlinks", "январь 2015 ... январь 2017",
   [Коротко], [
     Интеграция платформ _Athlinks_ и _Chronotrack_ с применением идей и принципов DDD. \
@@ -237,17 +233,6 @@
     Участие в пресейл оценке проектов. \
   ],
   [Функция], [Ведущий инженер-программист],
-)
-
-#job(
-  "Freelance", "апрель 2013 ... сентябрь 2013",
-  [Проект], [_Optoviq.ru_],
-  [Коротко], [
-    Single Page Application (SPA) для торгового рынка «Садовод». \
-  ],
-  [Функция], [Инженер-программист],
-  [Группа], [3 человека],
-  [Технологии], [ASP.NET Web API, AngularJS, EF5, MS SQL Server 2012],
 )
 
 #job(

@@ -70,23 +70,9 @@
     inset: (left: 0.4em),
     gr[Telegram:], [#link("https://t.me/belarustianin")[\@belarustianin]],
     gr[LinkedIn:], [#link("https://www.linkedin.com/in/belarustianin")[in/belarustianin]],
-    gr[Email:], [#link("mailto:pavelmakovich+cv-ru\@gmail.com")[pavelmakovich\@gmail.com]],
-    // gr[Mobile:], [+375 29 3 567 443],
+    gr[Email:], [#link("mailto:pavelmakovich+cv@gmail.com")[pavelmakovich\@gmail.com]],
   )
 ]
-
-// #columns(2)[
-//   #stack(dir: ttb)[
-//     / Email: #link("mailto:pavelmakovich\@gmail.com")[pavelmakovich\@gmail.com] \
-//     / Blog: https://mkvch.pgs.sh/ \
-//     / Projects: https://github.com/makovich \
-//     #colbreak()
-//     / LinkedIn: https://www.linkedin.com/in/belarustianin \
-//     / Telegram: \@belarustianin \
-//     / Mobile: +375 29 3 567 443 \
-//   ]
-// ]
-//
 
 #let p(it) = pad(left: 0.4em, par(
   first-line-indent: (amount: 1em, all: true),
@@ -107,10 +93,8 @@ and any other language of choice, delivering end-to-end solutions
 that scale from low-level systems to user-facing applications.
 I solve hard technical problems and ship production-ready systems;
 I design and maintain tooling, perform Linux administration,
-manage networking and virtualization, and have a passion for embedded systems.
+manage networking and virtualization.
 
-
-// Seasoned Software Engineer (generalist) with deep, hands-on expertise across systems and web development throughout the full SDLC. I build reliable, high-performance software with Rust, Bash, C\#, JavaScript, and any other language of choice, delivering end-to-end solutions that scale from low-level systems to user-facing applications. I solve hard technical problems and ship production-ready systems; I design and maintain tooling, perform Linux administration, manage networking and virtualization, and have a passion for embedded systems.
 
 = Open Source Projects
 
@@ -226,16 +210,21 @@ manage networking and virtualization, and have a passion for embedded systems.
 )
 
 #job(
-  "Self-employed", "Jan 2018 ... Present",
-  gr[Summary], [Small to medium projects mostly in Rust, C\#, JavaScript. Tools, websites, one-off ideas.],
+  "Private individual", "Nov 2025 ... Sep 2026",
+  gr[Summary], [
+    PLM systems (import, export, convertion of the documents). \
+    Kubernetes (RKE1 -> RKE2 migration planning and execution). \
+    Making self-contained platform installator for isolated environments. \
+  ],
+  gr[Technologies], [K8s, T-Flex DOCs, IPS PLM, ASP.NET Core, Groovy (JVM).],
 )
 
 #job(
   "Athlinks", "Jan 2015 ... Jan 2017",
   gr[Summary], [
     Integrating two platforms (Athlinks and Chronotrack): aligning their domain models with Domain-Driven Design (DDD) principles. \
-    Set up Continuous Integration pipeline for .NET and JavaScript apps, defining team branching model. \
-    Migrating from “JS as an extension of server-side generated HTML” to “JS as a first class citizen SPA”. \
+    Set up CI pipeline for .NET and JavaScript apps; defining team branching model. \
+    Migrating from “JS as an extension of server-side generated HTML” to “JS as an SPA”. \
     Shared accounts of two platforms by utilizing invitations model. \
     Email notifications subsystem. \
     Sitemap generation tool for millions of URLs to be indexed by search engines. \
@@ -245,10 +234,10 @@ manage networking and virtualization, and have a passion for embedded systems.
 )
 
 #job(
-  "Altoros", "beg. 2014 ... end. 2014",
+  "Altoros", "beg 2014 ... end 2014",
   gr[Summary], [
     Company’s internal SharePoint projects (reporting, data analysis with SQL). \
-    In-house caching proxy for weather forecast providers for Sensio AS (asp.net web api, mobile html5). \
+    In-house caching proxy for weather forecast providers (asp.net web api, mobile html5). \
     Company’s intranet site for salary payments displaying (asp.net mvc, sql compact, active directory, twitter bootstrap, handsontable). \
     Software estimation on presales activities. \
   ],
@@ -267,7 +256,7 @@ manage networking and virtualization, and have a passion for embedded systems.
 )
 
 #job(
-  "Intetics, Co", "beg. 2012 ... end. 2012",
+  "Intetics, Co", "beg 2012 ... end 2012",
   gr[Project], [_Accelify_],
   gr[Summary], [
     Set of education management tools designed for maximizing Medicaid reimbursements. \
@@ -278,7 +267,7 @@ manage networking and virtualization, and have a passion for embedded systems.
 )
 
 #job(
-  "RealStock", "mid. 2007 ... end. 2008",
+  "RealStock", "mid 2007 ... end 2008",
   gr[Summary], [
     UI design and coding Quoch Lite—user friendly stock monitor app (.NET 2.0, GDI+, WinApi). \
     Web-app for managing insurance contracts (project coordinator, JavaScript developer). \
